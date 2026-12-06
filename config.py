@@ -5,6 +5,7 @@ PROJECT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PROJECT_DIR / "data"
 
 CARS_FILE = DATA_DIR / "cars.json"
+MODEL_FILE = DATA_DIR / "car_price_model.cbm"
 NEW_LINKS_FILE = DATA_DIR / "new_links.json"
 USED_LINKS_FILE = DATA_DIR / "used_links.json"
 CHECKPOINT_FILE = DATA_DIR / "checkpoint.json"
